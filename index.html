@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summative Lab - Dictionary Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dictionary Search</h1>
+  </header>
+
+  <main>
+    <!-- Search form -->
+    <form id="search-form" role="search" aria-label="Dictionary search form">
+      <input 
+        type="text" 
+        id="search-input" 
+        name="search-input" 
+        placeholder="Enter a word..."
+        aria-required="true"
+        required
+      >
+      <button type="submit" aria-label="Search for word definition">Search</button>
+    </form>
+
+    <!-- Results section -->
+    <section id="results" aria-live="polite">
+      <h2>Results</h2>
+      <p id="definition">Definition will appear here...</p>
+      <audio id="audio" controls style="display:none;" aria-label="Word pronunciation"></audio>
+    </section>
+  </main>
+
+  <!-- Connect JS -->
+  <script src="index.js"></script>
+</body>
+</html>

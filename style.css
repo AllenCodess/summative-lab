@@ -1,0 +1,53 @@
+/* Basic page setup */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: lightblue;
+  color: #333;
+}
+
+/* Center only the page title */
+header h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Style the search form */
+form {
+  display: flex;               /* keeps input and button on the same line */
+  justify-content: center;     /* center them horizontally */
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;                /* space inside the input box */
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 16px;
+  margin-left: 5px;            /* space between input and button */
+  cursor: pointer;             /* changes cursor to pointer on hover */
+}
+
+/* Results section */
+#results {
+  max-width: 600px;            /* limits width for easier reading */
+  margin: 0 auto;              /* centers the results box */
+  padding: 20px;
+  border-radius: 5px;
+}
+
+/* Headings and lists inside results */
+#results h2 {
+  margin-top: 0;
+}
+
+#results ul {
+  padding-left: 20px;          /* simple indentation for lists */
+}
+
+audio {
+  margin-top: 10px;
+}
